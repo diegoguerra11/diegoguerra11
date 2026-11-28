@@ -2,14 +2,11 @@
 <h3 align="center">Backend Developer | Arquitectura de Software & APIs Escalables</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/TU_LINKEDIN" target="blank">
+  <a href="www.linkedin.com/in/diego-guerra-ninataype-developer" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:TU_CORREO@ejemplo.com">
+  <a href="mailto:guerradiego92@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://TU_PORTAFOLIO.com" target="blank">
-    <img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio" />
   </a>
 </p>
 
@@ -18,9 +15,7 @@
 ### ⚙️ Sobre mí
 
 - 💻 Especializado en diseñar y construir **APIs REST / GraphQL**, microservicios y sistemas eficientes.
-- 🔭 Actualmente estoy trabajando en **NOMBRE_DEL_PROYECTO**
-- 🌱 Profundizando en **ARQUITECTURA / CLOUD / CONTENEDORES (ej. Kubernetes, Kafka, AWS)**
-- 💬 Pregúntame sobre **diseño de bases de datos, optimización de consultas, seguridad y arquitectura backend**
+- 🌱 Profundizando en **ARQUITECTURA / CLOUD / CONTENEDORES (ej. Kubernetes, Kafka, AWS, Spring Boot, Quarkus)**
 - ⚡ Enfoque: Código limpio, escalabilidad y buenas prácticas.
 
 ---
@@ -59,6 +54,6 @@
 ### 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&langs_count=8&theme=tokyonight" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=diegoguerra11&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diegoguerra11&layout=compact&langs_count=8&theme=tokyonight" />
 </p>
